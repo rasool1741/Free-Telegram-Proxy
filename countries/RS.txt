@@ -1,1 +1,0 @@
-tg://proxy?server=sadaservers.online&port=443&secret=b7aa78e40b75b7ee4c93f19671de5d93
