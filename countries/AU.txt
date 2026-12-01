@@ -1,0 +1,1 @@
+tg://proxy?server=113.20.6.216&port=443&secret=b89b70714409426dd9353441f770dcf1
