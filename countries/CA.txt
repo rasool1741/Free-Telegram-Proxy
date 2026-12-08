@@ -1,2 +1,1 @@
 tg://proxy?server=mci.ertasf.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=148.113.148.83&port=8443&secret=32f07ce69dc48b21eb31c1d02d00d244
