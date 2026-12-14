@@ -1,2 +1,0 @@
-tg://proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438
-tg://proxy?server=88.80.148.9&port=443&secret=18547e4beda2985ae56f04779f77049f
