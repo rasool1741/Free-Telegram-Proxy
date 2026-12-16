@@ -1,2 +1,1 @@
 tg://proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b
-tg://proxy?server=synoraquick.club&port=443&secret=ee6011c5240954b4a9f613a7f1493b8cbc7777772e6f76682e636f6d
