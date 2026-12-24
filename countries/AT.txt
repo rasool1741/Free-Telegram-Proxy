@@ -1,0 +1,1 @@
+tg://proxy?server=159.195.114.85&port=9443&secret=2325d6075a7dc9dbfbdaa5e54b2b46e3
