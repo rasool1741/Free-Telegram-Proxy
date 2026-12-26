@@ -1,3 +1,2 @@
-tg://proxy?server=tables.tamarwood.com&port=8443&secret=ee0db996d8845dc90aa36ac51212b3bace616c646572706174682e6272656e6b746563682e636f6d
-tg://proxy?server=fern.sorrelbay.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275
-tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7269612e7275
+tg://proxy?server=orders.cedarbakes.com&port=8443&secret=ee043f83af69788e6f32fbfc6b678b86de6f616b2e74617276656e6c6f6769632e636f6d
+tg://proxy?server=orchard.quincebarn.com&port=8443&secret=ee30cf18da9122e68f7a2c44d8fe1bd46f72697665722e6b657374726f627974652e636f6d
