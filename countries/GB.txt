@@ -1,5 +1,6 @@
 tg://proxy?server=82.39.154.188&port=8880&secret=eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d
-tg://proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d
-tg://proxy?server=169.58.220.25&port=443&secret=ee111111111111111111111111111111
-tg://proxy?server=s1.qrlink.my&port=443&secret=ee58c32eaf5c17d101679c31b3d3dbb5997777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267
 tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
+tg://proxy?server=s1.qrlink.my&port=443&secret=ee58c32eaf5c17d101679c31b3d3dbb5997777772e636c6f7564666c6172652e636f6d
+tg://proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d
+tg://proxy?server=matrixxx.top&port=853&secret=eee4508d288bf81791177a2f5e73ac06cf6d617472697878782e746f70
