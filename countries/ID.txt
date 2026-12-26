@@ -1,6 +1,5 @@
-tg://proxy?server=birchbrook.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d
 tg://proxy?server=oakbrook.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b62726f6f6b2e7061706572746561706f742e636f6d
-tg://proxy?server=ginger.kelpmoor.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275
-tg://proxy?server=polar.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d
-tg://proxy?server=cedarbakes.com&port=8443&secret=eef4953155d15c81ac7c6e795788289aba6f616b2e74617276656e6c6f6769632e636f6d
-tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7269612e7275
+tg://proxy?server=azure.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d
+tg://proxy?server=snowhollow.sorrelbay.xyz&port=8443&secret=eee2c5518fbe2912afd486461741874a54736e6f77686f6c6c6f772e736f7272656c6261792e78797a
+tg://proxy?server=tables.tamarwood.com&port=8443&secret=ee0db996d8845dc90aa36ac51212b3bace616c646572706174682e6272656e6b746563682e636f6d
+tg://proxy?server=crest.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
