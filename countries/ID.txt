@@ -1,3 +1,5 @@
-tg://proxy?server=winterdawn.brenktech.com&port=8443&secret=ee6ae8adf60187af83ce29aca6176506a577696e7465726461776e2e6272656e6b746563682e636f6d
-tg://proxy?server=polar.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d
-tg://proxy?server=apollo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d
+tg://proxy?server=oakbrook.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b62726f6f6b2e7061706572746561706f742e636f6d
+tg://proxy?server=ultra.paperteapot.com&port=8443&secret=eed09fb30e9ba945e3eb272875413c8c94756c7472612e7061706572746561706f742e636f6d
+tg://proxy?server=cedarbakes.com&port=8443&secret=ee445fc09d73521e2cc811c464eebe93b46f616b2e74617276656e6c6f6769632e636f6d
+tg://proxy?server=amber.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f7269612e7275
+tg://proxy?server=baysail.sorrelbay.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce8126706574726f766963682e7275
