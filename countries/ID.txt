@@ -1,4 +1,3 @@
-tg://proxy?server=bakes.brambleoven.com&port=8443&secret=eeca397e31ce6913da4d2f8a2476c88eba70696e6572696467652e7061706572746561706f742e636f6d
-tg://proxy?server=reef.sorrelbay.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275
-tg://proxy?server=echo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f646e732d73686f702e7275
-tg://proxy?server=crest.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b3570756c6b6f766f616972706f72742e7275
+tg://proxy?server=winterdawn.brenktech.com&port=8443&secret=ee6ae8adf60187af83ce29aca6176506a577696e7465726461776e2e6272656e6b746563682e636f6d
+tg://proxy?server=polar.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d
+tg://proxy?server=apollo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d
