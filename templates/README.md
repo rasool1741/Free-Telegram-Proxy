@@ -35,6 +35,8 @@
 
 **On a phone, the shortest path is the [live dashboard](https://0xradikal.github.io/Free-Telegram-Proxy/):**
 every row opens straight in Telegram and asks **Connect proxy?** — no copying, no app besides Telegram.
+Prefer to stay inside Telegram? [@configexBot](https://t.me/configexBot) → **🛡️ Free Proxy** shows the
+same lists as tap-to-connect buttons.
 
 **The Top 100** is the shortest list: it is drawn from `resilient` (one link per server IP),
 ranked by proven uptime and then by round-trip time, normally at most 5 links per network — and
@@ -150,7 +152,8 @@ distinct machines are behind it.
 `tme.txt` is the same list, in the same order, as `https://t.me/proxy?…` web links — they are
 clickable almost everywhere a URL is. `proxies.json` is the same list as structured rows
 (`server`, `port`, `secret`, `type`, `ip`, `country`, `asn`, `asn_org`, `rtt_ms`, `uptime`,
-`checks`, `sources`). All three are cross-checked against each other before publishing (see
+`checks`, `sources` — `["memory"]` marks a link that worked in the last two days but that no
+source lists right now). All three are cross-checked against each other before publishing (see
 [below](#-every-release-is-checked-before-it-is-published)). The legacy `top50.txt` is kept
 as the first 50 lines of `top100.txt` for existing users.
 
@@ -274,7 +277,8 @@ pool, and each one throws away work the next stage would have wasted:
 A link reaches `verified/` only if it passed **every** round — never just its best one. If a
 hostname resolves to several IPv4 addresses, **every** address must pass, because a Telegram
 client dials whichever address its resolver returns first and round-robin DNS rotates that
-order between users.
+order between users. The addresses are spread over the three rounds, so each one is tested in
+every run.
 
 <a id="live-verification-snapshot"></a>
 
@@ -287,10 +291,10 @@ that describes the lists, so it cannot drift from them:
 <!-- LIVE:END -->
 
 **The two rows that matter are "verified links" and "real servers".** In the run of
-`2026-10-28T15:54:58Z` (tested from 🇺🇸 US, Cloudflare colo `ORD`), **1,919** verified links
-pointed at only **409** servers on **366** IPs — and a single IP held **1,033** of them
-(**53.8 %**). Counting links alone would have overstated the number of distinct server IPs
-**5.2×**. That gap is the entire reason `resilient/` (one link per server IP) and the Top 100
+`2026-12-28T22:09:13Z` (tested from 🇺🇸 US, Cloudflare colo `ORD`), **2,765** verified links
+pointed at only **1,052** servers on **937** IPs — and a single IP held **145** of them
+(**5.2 %**). Counting links alone would have overstated the number of distinct server IPs
+**3.0×**. That gap is the entire reason `resilient/` (one link per server IP) and the Top 100
 network cap exist.
 
 <details>
@@ -298,24 +302,25 @@ network cap exist.
 
 | Stage | Links | Share of pool |
 |:--|--:|--:|
-| collected from 24 sources, deduplicated | 3,465 | 100 % |
-| hostname resolved | 3,184 | 91.9 % |
-| TCP connection accepted | 2,261 | 65.3 % |
-| relayed to a Telegram DC **at least once** | 1,938 | 55.9 % |
-| relayed in **all 3** rounds → `verified/` | **1,919** | **55.4 %** |
-| … as distinct servers (IP:port) | 409 | — |
-| … as distinct IPs → `resilient/` | **366** | — |
+| 26 sources and the memory of working links, deduplicated | 6,475 | 100 % |
+| hostname resolved | 5,876 | 90.7 % |
+| TCP connection accepted | 3,850 | 59.5 % |
+| relayed to a Telegram DC **at least once** | 2,836 | 43.8 % |
+| relayed in **all 3** rounds → `verified/` | **2,765** | **42.7 %** |
+| … as distinct servers (IP:port) | 1,052 | — |
+| … as distinct IPs → `resilient/` | **937** | — |
 
-Rounds run 20 s apart and a link that fails a round is not dialled again, so the distinct
-targets that passed shrink from round to round (**984 / 948 / 936**). Only **19** links
-(1.0 % of everything that ever worked) passed a round and then failed a later one — that is
-the `flaky` count. For this pool, flakiness is a small effect; aliasing is the large one.
+Rounds run 20 s apart. The addresses of a hostname are spread over them and a link that fails
+is not dialled again, so the distinct targets that passed (**3,057 / 2,653 / 2,421**) are not one set
+counted three times. Only **37** links (1.3 % of everything that ever worked) passed a round
+and then failed a later one — that is the `flaky` count. For this pool, flakiness is a small
+effect; aliasing is the large one.
 
 </details>
 
 > ### ⚠️ Read this before quoting the percentage
 >
-> **55 % is not a constant, and it is not a claim about your connection.** It was measured
+> **43 % is not a constant, and it is not a claim about your connection.** It was measured
 > from **one GitHub-hosted runner, in the United States, at one moment**. A proxy that fails
 > from that runner may work from Tehran or Moscow — and the reverse is just as true; censors
 > also block proxies that the runner can reach.
@@ -332,14 +337,14 @@ the `flaky` count. For this pool, flakiness is a small effect; aliasing is the l
 
 | | |
 |:--|:--|
-| **Tier sizes** | `all` 3,465 · `verified` 1,919 · `resilient` 366 · `stable` 346 · `classic` 177 · `faketls` 109 · `fast` 105 · `secure` 92 · `top100` 100 |
-| **Top 100** | 100 of 100 proven (the `stable` bar) · 47 networks · network cap 5 (not raised) |
-| **Concentration** | largest IP 1,033 links (53.8 % of verified) · largest network `79.182.27.0/24`, the same 1,033 |
-| **Rejected** (links) | `tcp:timeout` 671 · `dns` 281 · `tcp:ConnectionRefusedError` 227 · `tls:bad-hello` 134 · `eof` 80 · `ConnectionResetError` 50 · `dc:bad-frame` 30 · `multi-ip:some-addresses-fail` 28 · `timeout` 21 · `flaky` 19 · `tcp:OSError` 3 · `non-public-ip` 1 · `tls:hmac-mismatch` 1 — **1,546 total, exactly every link that was not verified** |
-| **Probing** | 2,419 distinct `(ip, port, secret)` targets · 1,948 distinct servers |
-| **Sources** | 24 configured (16 GitHub + 8 Telegram channels) · 24 returned proxies · 13 contributed servers no other source had |
-| **Server countries** | 22 (by DB-IP Lite) |
-| **Stage timings** | fetch 0.79 s · DNS 37.13 s · probe 88.92 s |
+| **Tier sizes** | `all` 6,475 · `verified` 2,765 · `resilient` 937 · `stable` 765 · `classic` 517 · `faketls` 244 · `fast` 238 · `secure` 203 · `top100` 100 |
+| **Top 100** | 100 of 100 proven (the `stable` bar) · 52 networks · network cap 5 (not raised) |
+| **Concentration** | largest IP 145 links (5.2 % of verified) · largest network `AS24940`, 703 links (25.4 %) |
+| **Rejected** (links) | `tcp:timeout` 1,546 · `dns` 599 · `tcp:ConnectionRefusedError` 429 · `tls:hmac-mismatch` 296 · `eof` 264 · `tls:bad-hello` 155 · `dc:bad-frame` 111 · `ConnectionResetError` 93 · `timeout` 93 · `multi-ip:some-addresses-fail` 50 · `flaky` 37 · `tcp:ConnectionResetError` 28 · `tcp:OSError` 5 · `non-public-ip` 4 — **3,710 total, exactly every link that was not verified** |
+| **Probing** | 8,893 distinct `(ip, port, secret)` targets · 4,284 distinct servers |
+| **Sources** | 26 configured (19 GitHub + 7 Telegram channels) · 26 returned proxies · 14 contributed servers no other source had · 31 links came from the memory |
+| **Server countries** | 30 (by DB-IP Lite) |
+| **Stage timings** | fetch 1.10 s · DNS 43.81 s · probe 311.67 s |
 
 </details>
 
@@ -507,8 +512,9 @@ Each safety property below is enforced by the publish step of
   them the step deepens progressively (2 → 4 → 8 → 32 → 128) until it appears, instead of
   cloning the whole history every 15 minutes.
 - **Fail-closed everywhere.** Missing `index.json`, `health.json`, `verified/`, `resilient/` or
-  top lists, a failed validator, a blown size budget, or a tree missing core source files
-  aborts the publish and leaves the previous good release in place.
+  top lists, a failed validator, a blown size budget, a run that suddenly finds fewer than half
+  of the last release's servers, or a tree missing core source files aborts the publish and
+  leaves the previous good release in place.
 - **No recursion.** The update workflow has no `push` trigger, the bot never writes the paths
   that trigger CI or Pages, and pushes made with `GITHUB_TOKEN` do not start new workflow runs.
 
@@ -531,7 +537,7 @@ the files stop changing: RTT and pass/fail are re-measured every run. It means t
 
 The output commit that a human commit is built on stays in history permanently (that is why
 the log above still shows `967e1c3`). History therefore grows by one output snapshot **per
-human commit**, not per run — the repository is about 2 MB today. Nothing is ever rewritten;
+human commit**, not per run — the repository is about 6 MB today. Nothing is ever rewritten;
 existing clones and links stay valid.
 
 ---
@@ -565,7 +571,7 @@ Handle a missing tier gracefully: a tier with no qualifying proxies is absent, n
 https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/health.json
 ```
 
-Regenerated every run. For each of the 24 sources it records `status` (`ok` / `empty` /
+Regenerated every run. For each source it records `status` (`ok` / `empty` /
 `fail`), HTTP code, attempt count, latency, how many proxies it listed, how many of those
 were verified, and the last error — so a dead or changed upstream is visible immediately
 instead of silently shrinking the output.
@@ -575,19 +581,19 @@ the file from the snapshot above, abridged:
 
 ```jsonc
 {
-  "updated": "2026-10-28T15:54:58Z",
+  "updated": "2026-12-28T22:09:13Z",
   "runner": { "loc": "US", "colo": "ORD" },        // where the test ran from (never its IP)
-  "per_round_ok_targets": [984, 948, 936],          // distinct targets that passed, per round
-  "timings_s": { "fetch": 0.79, "dns": 37.13, "probe": 88.92 },
-  "reasons": { "tcp:timeout": 671, "dns": 281, "tcp:ConnectionRefusedError": 227,
-               "tls:bad-hello": 134, "eof": 80, "flaky": 19 /* … */ },
+  "per_round_ok_targets": [3057, 2653, 2421],       // distinct targets that passed, per round
+  "timings_s": { "fetch": 1.1, "dns": 43.81, "probe": 311.67 },
+  "reasons": { "tcp:timeout": 1546, "dns": 599, "tcp:ConnectionRefusedError": 429,
+               "tls:hmac-mismatch": 296, "eof": 264, "flaky": 37 /* … */ },
   "sources": [
     { "id": "tgmtproxy", "kind": "github", "status": "ok", "http": 200, "attempts": 1,
-      "ms": 253, "found": 900, "verified": 895, "exclusive_verified_servers": 50,
+      "ms": 126, "found": 856, "verified": 511, "exclusive_verified_servers": 24,
       "error": null }
-    /* … 23 more … */
+    /* … 25 more … */
   ],
-  "operators": [ { "asn": 24940, "org": "Hetzner Online GmbH", "links": 399 } /* … */ ],
+  "operators": [ { "asn": 24940, "org": "Hetzner Online GmbH", "links": 703 } /* … */ ],
   "geoip": "DB-IP Lite (CC BY 4.0)"
 }
 ```
@@ -598,7 +604,7 @@ Three details worth knowing:
   important caveat when reading any success rate. The runner's IP address is deliberately
   never published.
 - **`reasons`** names why each rejected link was rejected (link counts; in the snapshot they
-  add up to exactly the 1,546 links that were not verified), so a source that starts emitting
+  add up to exactly the 3,710 links that were not verified), so a source that starts emitting
   garbage becomes visible instead of just quietly shrinking the output.
 - **`exclusive_verified_servers`** is leave-one-out: the verified servers that would disappear
   if this source were removed. It is the only number that justifies a source's place here.
@@ -621,20 +627,28 @@ detail.
 
 # ⚙️ How it works
 
-1. **Fetch** — 24 sources downloaded concurrently: 16 GitHub raw files and 8 public Telegram
+1. **Fetch** — 26 sources downloaded concurrently: 19 GitHub raw files and 7 public Telegram
    channels read through their public web preview (no login, no API key). Retries transient
-   errors, but stops at the first 4xx so a dead URL is *reported*, not hammered.
+   errors, “too many requests” included, but stops at a 404 so a dead URL is *reported*, not
+   hammered.
 2. **Parse** — every secret is parsed with TDLib's exact rules (classic, `dd`, `ee`; hex and
    base64). Anything Telegram itself would reject is dropped here.
 3. **Dedup** — links are merged by `(server, port, secret)`; every source that listed a proxy is
    remembered, which is what makes the leave-one-out source statistics possible.
 4. **Resolve** — every hostname is resolved; any non-public address rejects the link, and every
-   IPv4 address is tested, not just the first one.
-5. **Probe ×3** — TCP, FakeTLS HMAC where relevant, then `req_pq_multi` relayed to a Telegram
-   DC and our nonce checked in the reply. Three rounds, 20 s apart; each distinct target is
-   dialled once per round, and links that already failed are not dialled again.
+   IPv4 address is tested, not just the first one. A failed lookup or a private address gets a
+   second opinion over encrypted DNS first: Iran's filter forges `10.10.34.36` into the answers for
+   many names whose DNS servers are in Iran.
+5. **Probe ×3** — TCP, FakeTLS HMAC where relevant (with the ClientHello of the current official
+   client), then `req_pq_multi` relayed to a Telegram DC and our nonce checked in the reply.
+   Three rounds, 20 s apart. A link that fails is not dialled again, except that one known to
+   work gets a second try in the same round. At most 10 new connections per second go to one
+   network: tested faster, two large operators dropped half of our packets, and about 470
+   working links looked dead in a single run.
 6. **Remember** — one pass/fail bit per proxy is appended to `state.json` (the last 96 runs,
-   about a day; proxies unseen for 7 days are forgotten).
+   about a day; proxies unseen for 7 days are forgotten). A link that worked in the last two
+   days is tested again even when no source lists it any more: public lists rotate quickly, and
+   of 1,432 verified links they had dropped within 36 hours, 1,314 still worked (2026-12-28).
 7. **Rank** — `verified` → one link per IP (`resilient`) → `stable`, `fast`, the secret-type
    tiers, countries (DB-IP Lite) and the Top 100 with its network cap.
 8. **Publish** — validators and size budget, rolling-squash commit to `main`, jsDelivr purge,
@@ -645,10 +659,10 @@ detail.
 GitHub's `schedule:` cron is best-effort and is frequently delayed or skipped during busy
 periods. To hold a steady cadence anyway, this repository uses **three layers**:
 
-1. **`repository_dispatch` from a server timer** — a tiny always-on systemd timer sends one
+1. **`repository_dispatch` from an always-on server** — a small scheduler sends one
    `update-now` event every 15 minutes. It does nothing else: all collection, testing and
-   publishing runs on GitHub Actions. Of the last 60 update runs, 58 were started this way
-   and 2 by cron — all successful.
+   publishing runs on GitHub Actions. Of the 3,364 update runs GitHub listed on 2026-12-28,
+   3,252 were started this way, 108 by cron and 4 by hand.
 2. **Freshness gate** — each run first reads `index.json` from the remote tip and exits
    immediately if it is less than 13 minutes old (8 minutes for the timer's dispatch), so
    back-to-back triggers collapse into one run: no wasted runs, no double updates.
@@ -756,11 +770,12 @@ DB-IP attribution for country/ASN data.
 
 ## 🙌 Sources
 
-Thanks to every upstream maintainer. The **24 sources currently aggregated** are public lists
-from Airuop, Argh94, MustafaBaqer, SoliSpirit, Surfboardv2ray, Therealwh, dubblebyte,
-onlymeoneme, ryazhapov, shablin, tgmtproxy, tgproxypink, weltimistar777-crypto and
-whitegramseo on GitHub, and the public Telegram channels proxy_telegramt, ProxyMTProto,
-proxy_mtm, MTPROTO_MTPROXY_Telegram, TelMTProto, Myporoxy, TProxyRU and mtp4tg. IP country and
+Thanks to every upstream maintainer. The **26 sources currently aggregated** are public lists
+from Airuop, Argh94, Ashollii, Iliya3ProX, MustafaBaqer, SoliSpirit, Surfboardv2ray, Therealwh,
+dubblebyte, kort0881, moshraheem-sudo, onlymeoneme, ryazhapov, shablin, tgmtproxy,
+weltimistar777-crypto and yamraj0077 on GitHub, and the public Telegram channels
+proxy_telegramt, ProxyMTProto, proxy_mtm, MTPROTO_MTPROXY_Telegram, TelMTProto, TProxyRU and
+mtp4tg. IP country and
 ASN data: [DB-IP](https://db-ip.com) Lite (CC BY 4.0).
 
 Every source was fetched and measured before it was added. Lists that were measured and
@@ -803,8 +818,8 @@ community around this and the sister project.
 </td>
 <td width="260" valign="top">
 
-**🤖 [@configexBot](https://t.me/configexBot)** — the author's free V2Ray config extractor bot,
-right inside Telegram.
+**🤖 [@configexBot](https://t.me/configexBot)** — the author's free bot: the proxies of this
+list as tap-to-connect buttons, and a V2Ray config extractor.
 
 </td>
 <td width="260" valign="top">

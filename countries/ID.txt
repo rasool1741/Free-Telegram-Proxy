@@ -1,7 +1,0 @@
-tg://proxy?server=crest.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-tg://proxy?server=kite.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d
-tg://proxy?server=ultra.paperteapot.com&port=8443&secret=eed09fb30e9ba945e3eb272875413c8c94756c7472612e7061706572746561706f742e636f6d
-tg://proxy?server=orders.cedarbakes.com&port=8443&secret=ee9e618badfc31c2ed703ead07405c4b2d6f616b2e74617276656e6c6f6769632e636f6d
-tg://proxy?server=roast.clovermug.com&port=8443&secret=ee09d231f2fea2890fe6d1306379b43ebc70696e652e636f7276656c6c616e652e636f6d
-tg://proxy?server=orbitdune.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc969886f7262697464756e652e76616c656e6361726f6173742e636f6d
-tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7269612e7275
