@@ -288,21 +288,21 @@ This block is not a screenshot. The bot regenerates it on every run from the sam
 that describes the lists, so it cannot drift from them:
 
 <!-- LIVE:BEGIN -->
-**Last update:** `2026-12-29T07:53:48Z` · tested from `US` (Cloudflare colo `DFW`)
+**Last update:** `2026-12-29T16:12:05Z` · tested from `US` (Cloudflare colo `ORD`)
 
 | Stage | Count |
 |---|---:|
-| links in this run (all sources, deduplicated) | 6,475 |
-| … of them remembered: worked in the last 2 days, but no source lists them now | 131 |
-| unique servers (IP:port) probed | 4,320 |
-| **verified in all 3 rounds** (links) | **2,899** |
-| the same, counted as **real servers** | **1,136** (979 IPs) |
-| largest single IP's share of verified links | 210 (7.2%) |
-| largest network's (`AS24940`) share of verified links | 761 (26.2%) |
+| links in this run (all sources, deduplicated) | 6,688 |
+| … of them remembered: worked in the last 2 days, but no source lists them now | 157 |
+| unique servers (IP:port) probed | 4,430 |
+| **verified in all 3 rounds** (links) | **2,678** |
+| the same, counted as **real servers** | **1,144** (991 IPs) |
+| largest single IP's share of verified links | 127 (4.7%) |
+| largest network's (`AS24940`) share of verified links | 775 (28.9%) |
 
-`resilient` 979 · `fast` 246 · `stable` 868 · `verified` 2899 · `faketls` 248 · `secure` 220 · `classic` 545 · `all` 6475
+`resilient` 991 · `fast` 258 · `stable` 912 · `verified` 2678 · `faketls` 273 · `secure` 215 · `classic` 536 · `all` 6688
 
-[🇮🇷 IR 478](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/IR.txt) [🇩🇪 DE 161](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/DE.txt) [🇳🇱 NL 99](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/NL.txt) [🇫🇮 FI 71](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FI.txt) [🇵🇱 PL 32](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/PL.txt) [🇺🇸 US 26](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/US.txt) [🇭🇰 HK 22](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/HK.txt) [🇷🇺 RU 18](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/RU.txt) [🇫🇷 FR 11](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FR.txt) [🇸🇪 SE 10](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SE.txt) [🇸🇬 SG 10](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SG.txt) [🇬🇧 GB 8](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/GB.txt)
+[🇮🇷 IR 470](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/IR.txt) [🇩🇪 DE 163](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/DE.txt) [🇳🇱 NL 96](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/NL.txt) [🇫🇮 FI 70](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FI.txt) [🇵🇱 PL 61](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/PL.txt) [🇺🇸 US 25](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/US.txt) [🇭🇰 HK 20](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/HK.txt) [🇷🇺 RU 16](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/RU.txt) [🇫🇷 FR 12](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FR.txt) [🇸🇪 SE 9](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SE.txt) [🇸🇬 SG 9](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SG.txt) [🇬🇧 GB 8](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/GB.txt)
 <!-- LIVE:END -->
 
 **The two rows that matter are "verified links" and "real servers".** In the run of
