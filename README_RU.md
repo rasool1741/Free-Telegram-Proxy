@@ -319,21 +319,21 @@ MTProto в каждый момент мертва, а многое из того
 описывает списки, поэтому он не может с ними разойтись:
 
 <!-- LIVE:BEGIN -->
-**Последнее обновление:** `2026-12-31T07:38:42Z` · проверено из `US` (`IAD`)
+**Последнее обновление:** `2026-12-31T16:08:31Z` · проверено из `US` (`IAD`)
 
 | Этап | Количество |
 |---|---:|
-| ссылок в этом запуске (все источники, без дубликатов) | 6,990 |
-| … из них из памяти: работали в последние 2 дня, но сейчас их нет ни в одном источнике | 472 |
-| уникальных серверов (IP:порт) проверено | 4,683 |
-| **прошли проверку во всех 3 раундах** (ссылки) | **3,183** |
-| то же, в **реальных серверах** | **1,388** (1,182 IP) |
-| доля самого частого IP среди проверенных ссылок | 221 (6.9%) |
-| доля крупнейшей сети (`AS24940`) среди проверенных ссылок | 761 (23.9%) |
+| ссылок в этом запуске (все источники, без дубликатов) | 7,028 |
+| … из них из памяти: работали в последние 2 дня, но сейчас их нет ни в одном источнике | 462 |
+| уникальных серверов (IP:порт) проверено | 4,699 |
+| **прошли проверку во всех 3 раундах** (ссылки) | **3,233** |
+| то же, в **реальных серверах** | **1,414** (1,204 IP) |
+| доля самого частого IP среди проверенных ссылок | 219 (6.8%) |
+| доля крупнейшей сети (`AS24940`) среди проверенных ссылок | 738 (22.8%) |
 
-`resilient` 1182 · `fast` 298 · `stable` 1147 · `verified` 3183 · `faketls` 392 · `secure` 224 · `classic` 600 · `all` 6990
+`resilient` 1204 · `fast` 305 · `stable` 1155 · `verified` 3233 · `faketls` 409 · `secure` 220 · `classic` 607 · `all` 7028
 
-[🇮🇷 IR 527](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/IR.txt) [🇩🇪 DE 164](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/DE.txt) [🇳🇱 NL 94](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/NL.txt) [🇮🇩 ID 93](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/ID.txt) [🇵🇱 PL 90](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/PL.txt) [🇫🇮 FI 82](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FI.txt) [🇺🇸 US 26](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/US.txt) [🇭🇰 HK 20](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/HK.txt) [🇷🇺 RU 16](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/RU.txt) [🇫🇷 FR 11](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FR.txt) [🇸🇪 SE 10](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SE.txt) [🇬🇧 GB 9](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/GB.txt)
+[🇮🇷 IR 540](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/IR.txt) [🇩🇪 DE 163](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/DE.txt) [🇮🇩 ID 100](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/ID.txt) [🇵🇱 PL 91](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/PL.txt) [🇳🇱 NL 89](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/NL.txt) [🇫🇮 FI 84](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FI.txt) [🇺🇸 US 25](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/US.txt) [🇭🇰 HK 22](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/HK.txt) [🇷🇺 RU 21](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/RU.txt) [🇫🇷 FR 11](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FR.txt) [🇬🇧 GB 11](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/GB.txt) [🇸🇪 SE 10](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SE.txt)
 <!-- LIVE:END -->
 
 **Главные строки — «проверенные ссылки» и «реальные серверы».** В запуске
