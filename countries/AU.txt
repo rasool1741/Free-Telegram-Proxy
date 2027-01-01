@@ -1,1 +1,2 @@
+tg://proxy?server=84.247.183.97&port=8888&secret=70b0f5304cb7ddb9560f6ad6bc6f80ac
 tg://proxy?server=51.161.180.26&port=8443&secret=dd104462821249bd7ac519130220c25d09
