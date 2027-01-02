@@ -1,45 +1,45 @@
 {
  "funnel": {
-  "dc_ok_any_round": 3194,
-  "dns_ok": 6329,
-  "links_collected": 6933,
-  "links_remembered": 274,
-  "tcp_ok": 4136,
+  "dc_ok_any_round": 3141,
+  "dns_ok": 6172,
+  "links_collected": 6771,
+  "links_remembered": 293,
+  "tcp_ok": 4049,
   "top_ip_share": {
-   "links": 223,
-   "share": 0.0704
+   "links": 216,
+   "share": 0.069
   },
   "top_network_share": {
-   "links": 1020,
+   "links": 964,
    "network": "AS215133",
-   "share": 0.3221
+   "share": 0.3079
   },
-  "unique_servers_probed": 4630,
-  "unique_targets_probed": 9555,
-  "verified_ips": 1245,
-  "verified_links": 3167,
-  "verified_servers": 1454
+  "unique_servers_probed": 4557,
+  "unique_targets_probed": 9117,
+  "verified_ips": 1283,
+  "verified_links": 3131,
+  "verified_servers": 1496
  },
  "geoip": "DB-IP Lite (CC BY 4.0)",
  "operators": [
   {
    "asn": 215133,
-   "links": 1020,
+   "links": 964,
    "org": "Jakub Witkowski"
   },
   {
    "asn": 24940,
-   "links": 630,
+   "links": 621,
    "org": "Hetzner Online GmbH"
   },
   {
    "asn": 201309,
-   "links": 461,
+   "links": 463,
    "org": "Morteza Imani Bidgoli"
   },
   {
    "asn": 208220,
-   "links": 151,
+   "links": 148,
    "org": "Offerhost Solutions Inc"
   },
   {
@@ -54,44 +54,44 @@
   },
   {
    "asn": 205256,
-   "links": 89,
+   "links": 88,
    "org": "Farmad Salamat Paras co. LLC"
   },
   {
    "asn": 198584,
-   "links": 77,
+   "links": 79,
    "org": "PIO-Hosting GmbH"
+  },
+  {
+   "asn": 201949,
+   "links": 54,
+   "org": "Seed Technologies LTD."
   },
   {
    "asn": 57043,
    "links": 52,
    "org": "HOSTKEY B.V."
-  },
-  {
-   "asn": 210644,
-   "links": 42,
-   "org": "AEZA GROUP LLC"
   }
  ],
  "per_round_ok_targets": [
-  3505,
-  3129,
-  3096
+  3389,
+  3046,
+  3022
  ],
  "reasons": {
-  "ConnectionResetError": 82,
-  "dc:bad-frame": 100,
-  "dns": 604,
-  "eof": 251,
-  "flaky": 25,
-  "multi-ip:some-addresses-fail": 48,
+  "ConnectionResetError": 73,
+  "dc:bad-frame": 109,
+  "dns": 599,
+  "eof": 232,
+  "flaky": 6,
+  "multi-ip:some-addresses-fail": 50,
   "non-public-ip": 1,
-  "tcp:ConnectionRefusedError": 508,
-  "tcp:ConnectionResetError": 22,
-  "tcp:timeout": 1616,
-  "timeout": 80,
-  "tls:bad-hello": 158,
-  "tls:hmac-mismatch": 271
+  "tcp:ConnectionRefusedError": 477,
+  "tcp:ConnectionResetError": 26,
+  "tcp:timeout": 1574,
+  "timeout": 70,
+  "tls:bad-hello": 155,
+  "tls:hmac-mismatch": 268
  },
  "runner": {
   "colo": "IAD",
@@ -101,15 +101,15 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 28,
+   "exclusive_verified_servers": 23,
    "found": 870,
    "http": 200,
    "id": "tgmtproxy",
    "kind": "github",
-   "ms": 549,
+   "ms": 105,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/proxies.txt",
-   "verified": 503
+   "verified": 567
   },
   {
    "attempts": 1,
@@ -119,7 +119,7 @@
    "http": 200,
    "id": "weltimistar",
    "kind": "github",
-   "ms": 87,
+   "ms": 89,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/weltimistar777-crypto/MTProxy/refs/heads/main/proxy.txt",
    "verified": 6
@@ -127,25 +127,25 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 17,
-   "found": 622,
+   "exclusive_verified_servers": 2,
+   "found": 683,
    "http": 200,
    "id": "vestranet",
    "kind": "github",
-   "ms": 108,
+   "ms": 87,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/mtproto.txt",
-   "verified": 454
+   "verified": 665
   },
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 56,
+   "exclusive_verified_servers": 61,
    "found": 3434,
    "http": 200,
    "id": "weltimistar-archive",
    "kind": "github",
-   "ms": 470,
+   "ms": 396,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/weltimistar777-crypto/MTProxy/refs/heads/main/archives.txt",
    "verified": 916
@@ -153,12 +153,12 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 4,
+   "exclusive_verified_servers": 8,
    "found": 200,
    "http": 200,
    "id": "dubblebyte",
    "kind": "github",
-   "ms": 503,
+   "ms": 168,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/dubblebyte/free-mtproto-proxies/main/all_proxies.txt",
    "verified": 196
@@ -166,12 +166,12 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 1,
+   "exclusive_verified_servers": 2,
    "found": 57,
    "http": 200,
    "id": "ryazhapov",
    "kind": "github",
-   "ms": 519,
+   "ms": 126,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/ryazhapov/tg-proxy-list/main/proxy.txt",
    "verified": 57
@@ -179,41 +179,41 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 1,
-   "found": 193,
+   "exclusive_verified_servers": 3,
+   "found": 191,
    "http": 200,
    "id": "therealwh-eu",
    "kind": "github",
-   "ms": 152,
+   "ms": 125,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Therealwh/MTPproxyLIST/refs/heads/main/verified/proxy_eu_verified.txt",
-   "verified": 150
+   "verified": 165
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 406,
+   "found": 402,
    "http": 200,
    "id": "surfboard",
    "kind": "github",
-   "ms": 119,
+   "ms": 122,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Surfboardv2ray/TGProto/refs/heads/main/proxies.txt",
-   "verified": 268
+   "verified": 271
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 633,
+   "found": 694,
    "http": 200,
    "id": "argh94-scraper",
    "kind": "github",
-   "ms": 86,
+   "ms": 56,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Argh94/telegram-proxy-scraper/refs/heads/main/proxy.txt",
-   "verified": 555
+   "verified": 644
   },
   {
    "attempts": 1,
@@ -223,10 +223,10 @@
    "http": 200,
    "id": "airuop",
    "kind": "github",
-   "ms": 120,
+   "ms": 180,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Airuop/MTProtoCollector/main/proxy/mtproto.json",
-   "verified": 12
+   "verified": 14
   },
   {
    "attempts": 1,
@@ -236,72 +236,72 @@
    "http": 200,
    "id": "solispirit",
    "kind": "github",
-   "ms": 49,
+   "ms": 75,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-   "verified": 405
+   "verified": 416
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 459,
+   "found": 538,
    "http": 200,
    "id": "argh94",
    "kind": "github",
-   "ms": 162,
+   "ms": 112,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Argh94/Proxy-List/main/MTProto.txt",
-   "verified": 385
+   "verified": 499
   },
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 8,
-   "found": 894,
+   "exclusive_verified_servers": 11,
+   "found": 924,
    "http": 200,
    "id": "onlymeoneme",
    "kind": "github",
-   "ms": 147,
+   "ms": 35,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/onlymeoneme/mtproto/refs/heads/main/all_proxies_list.txt",
-   "verified": 682
+   "verified": 748
   },
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 0,
-   "found": 451,
+   "exclusive_verified_servers": 3,
+   "found": 448,
    "http": 200,
    "id": "shablin",
    "kind": "github",
-   "ms": 61,
+   "ms": 64,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/shablin/mtproto-proxy/refs/heads/main/data/valid_proxy.txt",
-   "verified": 411
+   "verified": 419
   },
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 56,
-   "found": 1083,
+   "exclusive_verified_servers": 58,
+   "found": 1258,
    "http": 200,
    "id": "mtproto-auto",
    "kind": "github",
-   "ms": 191,
+   "ms": 164,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/moshraheem-sudo/mtproto-auto-proxies/main/proxies.txt",
-   "verified": 848
+   "verified": 1031
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 53,
-   "found": 370,
+   "found": 369,
    "http": 200,
    "id": "yamraj0077",
    "kind": "github",
-   "ms": 496,
+   "ms": 194,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/yamraj0077/telegram-proxy-bot/main/mtpro_proxies.txt",
    "verified": 255
@@ -309,41 +309,41 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 37,
-   "found": 621,
+   "exclusive_verified_servers": 44,
+   "found": 590,
    "http": 200,
    "id": "subharvest",
    "kind": "github",
-   "ms": 517,
+   "ms": 178,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Ashollii/SubHarvest/main/output/proxies.txt",
-   "verified": 487
+   "verified": 482
   },
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 22,
-   "found": 1090,
+   "exclusive_verified_servers": 31,
+   "found": 1094,
    "http": 200,
    "id": "kort0881-history",
    "kind": "github",
-   "ms": 569,
+   "ms": 413,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/data/proxy_history.json",
-   "verified": 594
+   "verified": 596
   },
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 88,
-   "found": 121,
+   "exclusive_verified_servers": 96,
+   "found": 122,
    "http": 200,
    "id": "good-proxies",
    "kind": "github",
-   "ms": 526,
+   "ms": 399,
    "status": "ok",
    "url": "https://raw.githubusercontent.com/Iliya3ProX/good_proxies/main/proxies.txt",
-   "verified": 119
+   "verified": 121
   },
   {
    "attempts": 1,
@@ -353,49 +353,49 @@
    "http": 200,
    "id": "tg-proxy_telegramt",
    "kind": "telegram",
-   "ms": 977,
+   "ms": 767,
    "status": "ok",
    "url": "https://t.me/s/proxy_telegramt",
-   "verified": 76
+   "verified": 75
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 41,
+   "found": 40,
    "http": 200,
    "id": "tg-ProxyMTProto",
    "kind": "telegram",
-   "ms": 873,
+   "ms": 651,
    "status": "ok",
    "url": "https://t.me/s/ProxyMTProto",
-   "verified": 35
+   "verified": 36
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 3,
+   "found": 4,
    "http": 200,
    "id": "tg-proxy_mtm",
    "kind": "telegram",
-   "ms": 855,
+   "ms": 686,
    "status": "ok",
    "url": "https://t.me/s/proxy_mtm",
-   "verified": 3
+   "verified": 4
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 20,
+   "found": 18,
    "http": 200,
    "id": "tg-MTPROTO_MTPROXY_Telegram",
    "kind": "telegram",
-   "ms": 934,
+   "ms": 785,
    "status": "ok",
    "url": "https://t.me/s/MTPROTO_MTPROXY_Telegram",
-   "verified": 19
+   "verified": 17
   },
   {
    "attempts": 1,
@@ -405,7 +405,7 @@
    "http": 200,
    "id": "tg-TelMTProto",
    "kind": "telegram",
-   "ms": 806,
+   "ms": 642,
    "status": "ok",
    "url": "https://t.me/s/TelMTProto",
    "verified": 13
@@ -413,34 +413,34 @@
   {
    "attempts": 1,
    "error": null,
-   "exclusive_verified_servers": 1,
-   "found": 36,
+   "exclusive_verified_servers": 0,
+   "found": 34,
    "http": 200,
    "id": "tg-TProxyRU",
    "kind": "telegram",
-   "ms": 901,
+   "ms": 776,
    "status": "ok",
    "url": "https://t.me/s/TProxyRU",
-   "verified": 30
+   "verified": 27
   },
   {
    "attempts": 1,
    "error": null,
    "exclusive_verified_servers": 0,
-   "found": 21,
+   "found": 25,
    "http": 200,
    "id": "tg-mtp4tg",
    "kind": "telegram",
-   "ms": 839,
+   "ms": 679,
    "status": "ok",
    "url": "https://t.me/s/mtp4tg",
-   "verified": 20
+   "verified": 24
   }
  ],
  "timings_s": {
-  "dns": 50.49,
-  "fetch": 1.0,
-  "probe": 368.58
+  "dns": 40.32,
+  "fetch": 0.81,
+  "probe": 342.02
  },
- "updated": "2027-01-02T01:38:45Z"
+ "updated": "2027-01-02T08:38:34Z"
 }

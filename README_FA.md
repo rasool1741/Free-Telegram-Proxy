@@ -322,21 +322,21 @@ workflow بعد از هر انتشار، کش پرکاربردترین فایل�
 این بخش عکس نیست. ربات در هر اجرا آن را از همان `index.json` که لیست‌ها را توصیف می‌کند می‌سازد، پس نمی‌تواند با آن‌ها ناهماهنگ شود:
 
 <!-- LIVE:BEGIN -->
-**آخرین به‌روزرسانی:** `2027-01-02T01:38:45Z` · محل تست: `US` (`IAD`)
+**آخرین به‌روزرسانی:** `2027-01-02T08:38:34Z` · محل تست: `US` (`IAD`)
 
 | مرحله | تعداد |
 |---|---:|
-| لینک در این دور (همهٔ منابع، بدون تکرار) | 6,933 |
-| … از این تعداد به‌یادمانده: در ۲ روز اخیر کار کرده، ولی الان در هیچ منبعی نیست | 274 |
-| سرور یکتا (IP:پورت) که تست شد | 4,630 |
-| **تأییدشده در همهٔ 3 دور** (لینک) | **3,167** |
-| همان‌ها، بر حسب **سرور واقعی** | **1,454** (1,245 IP) |
-| سهم پرتکرارترین IP از لینک‌های تأییدشده | 223 (7.0%) |
-| سهم بزرگ‌ترین شبکه (`AS215133`) از لینک‌های تأییدشده | 1,020 (32.2%) |
+| لینک در این دور (همهٔ منابع، بدون تکرار) | 6,771 |
+| … از این تعداد به‌یادمانده: در ۲ روز اخیر کار کرده، ولی الان در هیچ منبعی نیست | 293 |
+| سرور یکتا (IP:پورت) که تست شد | 4,557 |
+| **تأییدشده در همهٔ 3 دور** (لینک) | **3,131** |
+| همان‌ها، بر حسب **سرور واقعی** | **1,496** (1,283 IP) |
+| سهم پرتکرارترین IP از لینک‌های تأییدشده | 216 (6.9%) |
+| سهم بزرگ‌ترین شبکه (`AS215133`) از لینک‌های تأییدشده | 964 (30.8%) |
 
-`resilient` 1245 · `fast` 326 · `stable` 1151 · `verified` 3167 · `faketls` 416 · `secure` 214 · `classic` 650 · `all` 6933
+`resilient` 1283 · `fast` 339 · `stable` 1183 · `verified` 3131 · `faketls` 419 · `secure` 209 · `classic` 689 · `all` 6771
 
-[🇮🇷 IR 530](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/IR.txt) [🇳🇱 NL 146](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/NL.txt) [🇩🇪 DE 119](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/DE.txt) [🇮🇩 ID 109](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/ID.txt) [🇵🇱 PL 97](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/PL.txt) [🇫🇮 FI 86](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FI.txt) [🇺🇸 US 36](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/US.txt) [🇬🇧 GB 25](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/GB.txt) [🇭🇰 HK 19](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/HK.txt) [🇷🇺 RU 18](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/RU.txt) [🇫🇷 FR 12](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FR.txt) [🇸🇬 SG 10](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SG.txt)
+[🇮🇷 IR 549](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/IR.txt) [🇳🇱 NL 164](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/NL.txt) [🇩🇪 DE 119](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/DE.txt) [🇮🇩 ID 108](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/ID.txt) [🇵🇱 PL 97](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/PL.txt) [🇫🇮 FI 81](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FI.txt) [🇺🇸 US 35](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/US.txt) [🇬🇧 GB 26](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/GB.txt) [🇷🇺 RU 26](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/RU.txt) [🇭🇰 HK 20](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/HK.txt) [🇫🇷 FR 11](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/FR.txt) [🇸🇬 SG 10](https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/countries/SG.txt)
 <!-- LIVE:END -->
 
 **دو ردیف مهم «لینک‌های تأییدشده» و «سرورهای واقعی» است.** در اجرای `2026-12-28T22:09:13Z` (تست از 🇺🇸 آمریکا، colo کلادفلر `ORD`)، **۲٬۷۶۵** لینک تأییدشده فقط به **۱٬۰۵۲** سرور روی **۹۳۷** IP می‌رسیدند — و یک IP به‌تنهایی **۱۴۵** تا از آن‌ها را داشت (**۵٫۲٪**). شمردن لینک به‌تنهایی تعداد IPهای متمایز سرور را **۳٫۰ برابر** بیشتر نشان می‌داد. همین فاصله کل دلیل وجود `resilient/` (از هر IP یک لینک) و سقف شبکه در Top 100 است.
